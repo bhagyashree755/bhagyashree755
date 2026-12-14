@@ -2,7 +2,7 @@
 
 **Freelance e-commerce & AI automation · Founder, [Zarasi Digital](https://zarasilife.com)**
 
-I help e-commerce businesses run faster, safer and simpler stores, with clean processes and right-sized automation (not automating everything). I'm a Technical Product Owner for e-commerce today, with a full-stack development background and 4+ years as a Senior Business Analyst before that. I work through processes, rules and documentation, so what I build is easy to hand over.
+I help e-commerce businesses run faster, safer and simpler stores, with clean processes and right-sized automation (not automating everything). I'm a Technical Product Owner for e-commerce today, with a full-stack development background and 10+ years as a Senior Business Analyst before that. I work through processes, rules and documentation, so what I build is easy to hand over.
 
 ---
 
